@@ -1,0 +1,50 @@
+{
+  "send_interval_seconds": 10,
+  "sensors": [
+    {
+      "device_id": "dows-lake",
+      "location": "Dow's Lake",
+      "connection_string_env": "DOWS_LAKE_CONNECTION_STRING",
+      "baseline": {
+        "iceThickness": 34.0,
+        "surfaceTemperature": -6.0,
+        "snowAccumulation": 4.0,
+        "externalTemperature": -12.0
+      }
+    },
+    {
+      "device_id": "fifth-avenue",
+      "location": "Fifth Avenue",
+      "connection_string_env": "FIFTH_AVENUE_CONNECTION_STRING",
+      "baseline": {
+        "iceThickness": 28.0,
+        "surfaceTemperature": -1.0,
+        "snowAccumulation": 6.0,
+        "externalTemperature": -7.0
+      }
+    },
+    {
+      "device_id": "nac",
+      "location": "NAC",
+      "connection_string_env": "NAC_CONNECTION_STRING",
+      "baseline": {
+        "iceThickness": 25.0,
+        "surfaceTemperature": 0.5,
+        "snowAccumulation": 2.0,
+        "externalTemperature": -3.0
+      }
+    }
+  ],
+  "noise": {
+    "iceThickness": 0.6,
+    "surfaceTemperature": 0.5,
+    "snowAccumulation": 0.4,
+    "externalTemperature": 0.6
+  },
+  "limits": {
+    "iceThickness": [15.0, 45.0],
+    "surfaceTemperature": [-20.0, 5.0],
+    "snowAccumulation": [0.0, 30.0],
+    "externalTemperature": [-30.0, 8.0]
+  }
+}
